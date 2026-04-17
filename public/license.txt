@@ -1,0 +1,59 @@
+**SILVER BILLING — SOFTWARE LICENSE AGREEMENT**
+*(Effective Date: 2026)*
+
+---
+
+**Copyright © 2026 Silver Billing. All rights reserved.**
+
+This Software License Agreement (“Agreement”) governs the use of the Silver Billing software (“Software”). By installing, accessing, or using the Software, you agree to be bound by the terms outlined below.
+
+---
+
+### 1. License Grant
+
+The Software is licensed, not sold. A valid license grants the user the non-exclusive, non-transferable right to use the Software for business or personal purposes at a single location.
+
+---
+
+### 2. Restrictions
+
+You may not:
+
+* Copy, distribute, sublicense, or resell the Software
+* Modify, reverse engineer, or attempt to extract source code
+* Use the Software on multiple systems without proper licensing
+
+---
+
+### 3. Data Ownership & Storage
+
+All data entered into the Software remains the sole property of the user.
+The Software operates entirely offline, and no data is transmitted to external servers.
+
+---
+
+### 4. Disclaimer of Warranty
+
+The Software is provided “as is” without warranties of any kind, express or implied, including but not limited to performance, reliability, or fitness for a particular purpose.
+
+---
+
+### 5. Limitation of Liability
+
+Under no circumstances shall the developer be held liable for any direct, indirect, incidental, or consequential damages arising from the use or inability to use the Software.
+
+---
+
+### 6. Termination
+
+This license may be terminated if the user violates any terms of this Agreement. Upon termination, all rights to use the Software must cease immediately.
+
+---
+
+### 7. Support
+
+For support or assistance, please contact your software provider.
+
+---
+
+**Developed by QuantaWeave**

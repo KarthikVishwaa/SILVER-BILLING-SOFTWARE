@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Silver Billing</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  background:#0b0b15;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:'Segoe UI',sans-serif;
+  overflow:hidden;
+  color:#fff;
+}
+
+/* Background */
+.bg{
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255,215,0,0.12), transparent 70%),
+    #0b0b15;
+  animation:fade 4s infinite alternate;
+}
+@keyframes fade{from{opacity:.75}to{opacity:1}}
+
+/* Container */
+.card{
+  text-align:center;
+  z-index:2;
+  animation:enter .6s ease;
+}
+@keyframes enter{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* Logo */
+.logo{
+  width:90px;height:90px;border-radius:50%;
+  background:linear-gradient(135deg,#ffd700,#c0a840,#8a7420);
+  display:flex;align-items:center;justify-content:center;
+  margin:auto;
+  box-shadow:0 0 50px rgba(255,215,0,.35);
+}
+
+/* Title */
+.title{
+  font-size:28px;
+  font-weight:800;
+  margin-top:18px;
+}
+.title span{color:#ffd700}
+
+/* Subtitle */
+.subtitle{
+  font-size:11px;
+  letter-spacing:3px;
+  color:#888;
+  margin-bottom:28px;
+}
+
+/* Progress */
+.progress{
+  width:240px;
+  height:3px;
+  background:#1c1c2a;
+  margin:auto;
+  border-radius:10px;
+  overflow:hidden;
+}
+.fill{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg,#c0a840,#ffd700);
+  transition:width .4s ease;
+}
+
+.status{
+  font-size:12px;
+  margin-top:10px;
+  color:#999;
+}
+
+/* Minimal Branding */
+.brand{
+  margin-top:28px;
+  font-size:11px;
+  color:#666;
+  letter-spacing:0.5px;
+}
+
+.brand strong{
+  color:#ffd700;
+  font-weight:600;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="card">
+
+  <div class="logo">💠</div>
+
+  <div class="title"><span>Silver</span> Billing</div>
+  <div class="subtitle">JEWELLERY MANAGEMENT</div>
+
+  <div class="progress">
+    <div class="fill" id="bar"></div>
+  </div>
+
+  <div class="status" id="status">Starting...</div>
+
+  <div class="brand">
+    Developed by <strong>QuantaWeave</strong>
+  </div>
+
+</div>
+
+<script>
+const steps = [
+  {p:20,t:"Loading database..."},
+  {p:40,t:"Preparing invoices..."},
+  {p:60,t:"Loading customers..."},
+  {p:80,t:"Applying settings..."},
+  {p:100,t:"Ready"}
+];
+
+let i=0;
+const run=setInterval(()=>{
+  if(i<steps.length){
+    bar.style.width=steps[i].p+"%";
+    status.textContent=steps[i].t;
+    i++;
+  } else clearInterval(run);
+},450);
+</script>
+
+</body>
+</html>
